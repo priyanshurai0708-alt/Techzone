@@ -1,6 +1,7 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import ProductCard from '../components/ProductCard';
 import { products, categories } from '../data/products';
+import { getProducts } from '../services/productService';
 import { Filter } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 
